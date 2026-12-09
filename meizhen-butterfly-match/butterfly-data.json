@@ -1,0 +1,166 @@
+{
+  "butterflies": [
+    {
+      "id": "tiger_moon",
+      "name": "斯氏紫斑蝶",
+      "alias": "",
+      "image": "tiger_moon.jpg",
+      "feature": "翅膀呈深藍紫色，邊緣可見一排白色斑點。",
+      "hint": "觀察深藍紫色翅膀與白色斑點。"
+    },
+    {
+      "id": "small_crow",
+      "name": "小紫斑蝶",
+      "alias": "",
+      "image": "small_crow.jpg",
+      "feature": "翅膀主要呈深褐色，外緣有細小白點。",
+      "hint": "找找看深褐色翅膀外緣的白點。"
+    },
+    {
+      "id": "blue_glassy",
+      "name": "青斑蝶",
+      "alias": "",
+      "image": "blue_glassy.jpg",
+      "feature": "翅膀上有明顯的淺藍色斑紋。",
+      "hint": "注意翅膀上的淺藍色斑紋。"
+    },
+    {
+      "id": "plain_tiger",
+      "name": "樺斑蝶",
+      "alias": "",
+      "image": "plain_tiger.jpg",
+      "feature": "翅膀呈橘黃色與黑色相間，外緣有白色斑點。",
+      "hint": "找橘黃色、黑色相間的翅膀。"
+    },
+    {
+      "id": "great_mormon",
+      "name": "大鳳蝶",
+      "alias": "",
+      "image": "great_mormon.jpg",
+      "feature": "翅膀顏色較淡，後翅有黑色尾突。",
+      "hint": "觀察後翅是否有尾突。"
+    },
+    {
+      "id": "common_mormon",
+      "name": "無尾鳳蝶",
+      "alias": "",
+      "image": "common_mormon.jpg",
+      "feature": "黑色翅膀上有許多白色斑紋，並帶有紅色小斑點。",
+      "hint": "找找黑白相間、帶紅色小斑點的翅膀。"
+    },
+    {
+      "id": "lime_butterfly",
+      "name": "柑橘鳳蝶",
+      "alias": "",
+      "image": "lime_butterfly.jpg",
+      "feature": "翅膀呈淡黃褐色，具有深色條紋與斑紋。",
+      "hint": "觀察淡色翅膀上的深色條紋。"
+    },
+    {
+      "id": "chiayi_satyr",
+      "name": "嘉義眉眼蝶",
+      "alias": "",
+      "image": "chiayi_satyr.jpg",
+      "feature": "翅膀呈褐色，翅面可見圓形眼狀斑紋。",
+      "hint": "找找翅膀上的圓形眼狀斑紋。"
+    },
+    {
+      "id": "common_lineblue",
+      "name": "波紋小灰蝶",
+      "alias": "",
+      "image": "common_lineblue.jpg",
+      "feature": "體型較小，翅膀呈灰褐色並有細緻波紋。",
+      "hint": "注意小型翅膀上的細波紋。"
+    },
+    {
+      "id": "taiwan_ringlet",
+      "name": "台灣波紋蛇目蝶",
+      "alias": "",
+      "image": "taiwan_ringlet.jpg",
+      "feature": "翅膀呈褐色，具有圓形眼狀斑紋。",
+      "hint": "觀察翅膀上像眼睛的圓斑。"
+    },
+    {
+      "id": "blacktip_leopard",
+      "name": "黑端豹斑蝶",
+      "alias": "",
+      "image": "blacktip_leopard.jpg",
+      "feature": "橘黃色翅膀上分布許多黑色斑點。",
+      "hint": "找橘黃色底色與黑色斑點。"
+    },
+    {
+      "id": "dead_leaf",
+      "name": "枯葉蝶",
+      "alias": "",
+      "image": "dead_leaf.jpg",
+      "feature": "翅膀外形與顏色像枯葉，呈褐色。",
+      "hint": "觀察像不像一片枯葉。"
+    },
+    {
+      "id": "blue_spotted_crow",
+      "name": "端紫斑蝶",
+      "alias": "",
+      "image": "blue_spotted_crow.jpg",
+      "feature": "翅膀呈深藍色，帶有明顯藍紫色斑點。",
+      "hint": "找深色翅膀上的藍紫色斑點。"
+    },
+    {
+      "id": "five_bar_swordtail",
+      "name": "綠斑鳳蝶",
+      "alias": "",
+      "image": "five_bar_swordtail.jpg",
+      "feature": "翅膀黑色底色上有黃綠色斑點。",
+      "hint": "注意黑色翅膀上的黃綠色斑點。"
+    },
+    {
+      "id": "red_spotted_papilio",
+      "name": "紅紋鳳蝶",
+      "alias": "",
+      "image": "red_spotted_papilio.jpg",
+      "feature": "翅膀以黑色為主，帶有鮮明紅色斑紋。",
+      "hint": "找黑色翅膀上的紅色斑紋。"
+    }
+  ],
+  "levels": {
+    "low": {
+      "label": "低年級｜蝴蝶小新手",
+      "count": 3,
+      "desc": "觀察蝴蝶翅膀的顏色與明顯花紋，認識校園周邊常見蝶類。",
+      "ids": [
+        "red_spotted_papilio",
+        "tiger_moon",
+        "blue_glassy"
+      ]
+    },
+    "mid": {
+      "label": "中年級｜蝴蝶觀察家",
+      "count": 6,
+      "desc": "比較不同蝴蝶翅膀的顏色、斑點、條紋與外形。",
+      "ids": [
+        "small_crow",
+        "plain_tiger",
+        "great_mormon",
+        "common_mormon",
+        "lime_butterfly",
+        "chiayi_satyr"
+      ]
+    },
+    "high": {
+      "label": "高年級｜蝴蝶辨識達人",
+      "count": 10,
+      "desc": "仔細比對相近的翅色、眼狀斑、尾突及翅膀紋路，提升觀察辨識能力。",
+      "ids": [
+        "tiger_moon",
+        "blue_spotted_crow",
+        "five_bar_swordtail",
+        "common_lineblue",
+        "taiwan_ringlet",
+        "blacktip_leopard",
+        "dead_leaf",
+        "plain_tiger",
+        "great_mormon",
+        "red_spotted_papilio"
+      ]
+    }
+  }
+}
